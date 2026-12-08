@@ -6,11 +6,15 @@ Artists
 
 - [Aditi Vengurlekar](https://aditivengurlekar.wixsite.com/fineart) captures the color and beauty of a San Diego sunset really nicely.
 - [Art B Laney](https://artblaney.com/) - San Diego artist with color Picasso-esque art.
+- [Casa de Colores](https://www.instagram.com/casadecolores.shop/) has cool Mexican masks, ornaments, and other crafts.
 - [Christine Hausserman](https://www.christinehausserman.com/) uses specialty coated glass beads and pieces to create stunning mosaics.
 - [Cliff Wassmann](https://www.instagram.com/studio_419) paints storm troopers with surfboards and Dune worms in Joshua Tree, haha!
 - [Courtney Scruggs](https://whatknotstudios.com/) creates gorgeous, terrifying bronze scultures with a strong nautical style.
+- [Cuzick Pottery](https://www.cuzickpottery.com/) has amazing pottery. Their studio was on the San Diego Pottery Tour.
 - [Elisabeth Hale](https://www.ehalegallery.com/) makes amazing, beautifully textured paintings of inspiring landscapes like the Grand Canyon, Arches National Park, and various coastal scenes.
 - [Eric Calvillo](https://ericcalvillo.art/) has a piece named "La Luz del Coyote" that I really like in a handmade frame. "Majestic" is really good too.
+- [EyeGato](https://www.instagram.com/_eyegato_/) creates mystical, weird drawings.
+- [Frank Mearns](https://www.instagram.com/mearnspottery/) had a bunch of amazing work at the San Diego Pottery Tour.
 - [Grant Pecoff](https://pecoff.com/) has mastered the art of painting water and beautiful beach scenes from all over the world. He has a very clean, minimalistic style that's really appealing to me.
 - [Ian Strom](https://www.instagram.com/glass.by.en/) makes amazing handblown borosilicate glass creations.
 - [Jared Lazar](https://jaredblacklazer.com/) has "Space Kitten" and "Moo Deng" pieces that are fantastic.
@@ -35,6 +39,7 @@ Artists
 - [Tessa Nicole Art](https://www.tessanicoleart.com/) - San Diego artist with a "textured pointillism" style. This was my favorite artist at the 2022 ArtWalk in Carlsbad.
 - [Tommy Siegel](https://tommysiegel.net/) likes to draw Extremely Accurate Birds with human legs and butts. Weird. I love it.
 - [Yves Goyatton](https://www.yvesgoyatton.com/) has some interesting sculpture - mostly truncated figures with brutalist elements or transparent sections.
+- [Zoey Knueppel](https://www.instagram.com/zoeyknu_) is an excellent ceramicist with an appealing organic style.
 
 Galleries
 
