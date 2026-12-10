@@ -74,3 +74,11 @@ uci set firewall.@rule[-1].target='ACCEPT'
 uci commit firewall
 /etc/init.d/firewall restart
 ```
+
+## Enable DNS Rebinding Protection
+
+I actually did it in the UI, but this is allegedly how you do it on the command line:
+
+```
+uci set dhcp.@dnsmasq[0].rebind_protection='1'
+```
